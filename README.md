@@ -35,7 +35,7 @@ Without `--steps` the first five steps run, including model training, and stored
 ## Repository layout
 
 ```
-index.html                  project page (GitHub Pages)
+docs/index.html             project page (GitHub Pages, served from /docs)
 README_expected_input.md    input format
 example_graph*.json         example patient graphs (made-up values)
 src/
