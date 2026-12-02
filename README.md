@@ -12,7 +12,7 @@ Each patient is represented as a sequence of FHIR encounter graphs (Encounter, C
 
 ## Data
 
-The clinical data (University Hospital Essen) are not public and **not part of this repository**. No patient data, derived files, checkpoints or result files are included. [`README_expected_input.md`](README_expected_input.md) describes the input format in detail. [`example_graph.json`](example_graph.json) shows the bare structure and [`example_graph_full.json`](example_graph_full.json) a complete example with made-up values, so you can build a mock data set and run the code on it.
+The clinical data (University Hospital Essen) are not public and **not part of this repository**. No patient data, derived files, checkpoints or result files are included. [`examples/README_expected_input.md`](examples/README_expected_input.md) describes the input format in detail. [`examples/example_graph.json`](examples/example_graph.json) shows the bare structure and [`examples/example_graph_full.json`](examples/example_graph_full.json) a complete example with made-up values, so you can build a mock data set and run the code on it.
 
 ## Quick start
 
@@ -36,8 +36,7 @@ Without `--steps` the first five steps run, including model training, and stored
 
 ```
 docs/index.html             project page (GitHub Pages, served from /docs)
-README_expected_input.md    input format
-example_graph*.json         example patient graphs (made-up values)
+examples/                   input format + example patient graphs (made-up values)
 src/
   review_experiments.py     entry point
   review/                   experiments, statistics, tables and figures
