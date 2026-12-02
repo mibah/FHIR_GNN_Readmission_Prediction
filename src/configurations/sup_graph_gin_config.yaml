@@ -1,0 +1,44 @@
+model: "sup_graph_gin"
+pretrainer: "sup_graph_gin"
+
+log_filepath: "./logs/"
+log_to_wandb: true
+log_interval: 10
+project_name: "FHIR"
+run_name: "Run_001"
+val_interval: 1
+verbose: false
+
+eval_train: true
+input_data_dir: "./data/"
+save_model: true
+input_model_file: "./model.pth"
+output_model_dir: "./saved_models/"
+num_workers: 8
+optimizer_name: "adam"
+split: "random"
+batch_size: 32
+epochs: 100
+epochs_save: 20
+lr: 0.001
+weight_decay: 0.0001
+gnn_type: "gin"
+num_layer: 5
+emb_dim: 300
+dropout_ratio: 0.5
+graph_pooling: "mean"
+JK: "last"
+aggr: "add"
+
+num_epoch: 50
+hidden_channels: 64
+default_feature_size: 50
+refresh_graph: false
+with_features: true
+super_node: true
+num_class: 5
+
+embedding_path_name: "./embeddings/embedding_dict.pkl"
+data_set_name: "100_patient_classification"
+
+config_file: "./config.yaml"

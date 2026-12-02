@@ -1,0 +1,39 @@
+{
+  "attributes": {
+    "class": "C34",
+    "patient_reference": "1000001",
+    "readmission": "Yes"
+  },
+  "nodes": [
+    {
+      "key": "Encounter:2000001",
+      "attributes": {
+        "label": "Encounter:2000001",
+        "code": "IMP",
+        "encounter_start": "2024-01-10T08:00:00+01:00",
+        "encounter_end": "2024-01-14T12:00:00+01:00",
+        "mortality_status": "alive",
+        "time": "2024-01-10"
+      }
+    },
+    {
+      "key": "Condition:3000001",
+      "attributes": {
+        "label": "Condition:3000001",
+        "code": "C34.9",
+        "time": "2024-01-10"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "key": "1-encounter-2",
+      "source": "Condition:3000001",
+      "target": "Encounter:2000001",
+      "undirected": false,
+      "attributes": {
+        "label": "encounter"
+      }
+    }
+  ]
+}
